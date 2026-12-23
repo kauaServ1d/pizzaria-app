@@ -1,0 +1,2 @@
+# Configuração real do banco (contém senha) — nunca enviar ao GitHub
+api/config.php
